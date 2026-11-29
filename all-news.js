@@ -37,7 +37,7 @@ August \'25 - Two of our papers are accepted at ACM EuroSys \'26.\
 December \'24 - Presented our latest work at the Azure Research - Systems group.\
 </li>\
 <li>\
-December \'24 - It was great presenting at the <a href="https://events.vtools.ieee.org/m/435828" target="_blank">vHive Community Meetup</a>.\
+December \'24 - It was great presenting at the vHive Community Meetup.\
 </li>\
 <li>\
 November \'24 - Presented an invited talk at the <a href="https://events.vtools.ieee.org/m/435828" target="_blank">IEEE Vancouver Consultants Network</a>.\
