@@ -54,11 +54,11 @@
 									</header>
 									<p> Chances are that you have heard the rapidly growing term "serverless" or even worked with serverless offerings such as <a href="https://aws.amazon.com/lambda/">AWS Lambda</a>. Everyone loves them because serverless cloud services provide fine-grained provisioning of resources that scale automatically with user demand. Function as a service (more commonly-known as FaaS) applications follow this serverless model. The developer provides their application as a set of functions that are executed in response to a user- or system-generated event. </p>
                                     <p> The emerging FaaS paradigm got us into thinking about its implications on future cloud servers. Specifically, we were curious to understand whether the short-lived, deeply-virtualized function executions have overheads on contemporary cloud processors. So we took the commercial-grade <a href="https://openwhisk.apache.org/">Apache OpenWhisk</a> FaaS platform and carefully ran it on real servers to investigate and identify the architectural implications of FaaS serverless computing. </p>
-                                    <p> We found that the FaaS workloads, along with the way that FaaS inherently interleaves short functions from various tenants frustrates many of the locality-preserving architectural structures common in modern processors. Some of our findings have been reported by others too. These include a noticeable slowdown due to containerization compared to native execution, and significant latency overhead of cold starts. However, we also realized deeper architectural overheads. For instance, short functions have considerably higher branch mispredictions rates, per invocation memory bandwidth usage is much higher compared to native execution, and inter-function interference has a major impact on the server's IPC. I invite you to read our paper to find out these and more detailed observations. </p>
+                                    <p> We found that the FaaS workloads, along with the way that FaaS inherently interleaves short functions from various tenants, frustrates many of the locality-preserving architectural structures common in modern processors. Some of our findings have been reported by others too. These include a noticeable slowdown due to containerization compared to native execution, and significant latency overhead of cold starts. However, we also realized deeper architectural overheads. For instance, short functions have considerably higher branch mispredictions rates, per invocation memory bandwidth usage is much higher compared to native execution, and inter-function interference has a major impact on the server's IPC. I invite you to read our paper to find out these and more detailed observations. </p>
 
 									<ul class="actions" align="center">
 										<li><a href="https://parallel.princeton.edu/papers/micro19-shahrad.pdf" class="button special icon fa-file-pdf-o">Paper</a></li>
-										<li><a href="bibtex/architectural_implications_of_function-as-a-service_computing.bib" class="button special icon fa-download" download="architectural_implications_of_function-as-a-service_computing.bib">BibTex</a></li>
+										<li><a href="bibtex/architectural_implications_of_function-as-a-service_computing.bib" class="button special icon fa-download" download="architectural_implications_of_function-as-a-service_computing.bib">BibTeX</a></li>
 										<li><a href="https://github.com/PrincetonUniversity/faas-profiler" class="button special icon fa-github">FaaSProfiler Tool & Benchmarks</a></li>
 									</ul>
 									
@@ -66,7 +66,7 @@
                                     
                                     <ol>
                                         <li> Invoking various functions with various invocation patterns made easy. You can simply specify synthetic distributions or feed in traces of inter-arrival times to describe complex invocation patterns in a rich JSON format. </li>
-                                        <li> Automated handling of large amount of performance and profiling data. </li>
+                                        <li> Automated handling of large amounts of performance and profiling data. </li>
                                         <li> A number of representative benchmarks and microbenchmarks. </li>
 									</ol>  
 									

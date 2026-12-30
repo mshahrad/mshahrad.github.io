@@ -13,7 +13,7 @@ July \'26 - Served on the HotCarbon \'26 panel on "AI and Carbon". (<a href="htt
 July \'26 - Our collaborative work with UCSC and Indiana University was presented at HotCarbon \'26.\
 </li>\
 <li>\
-June \'26 - Zihan presented our paper at ACM e-Energy \'26 at Banff.\
+June \'26 - Zihan presented our paper at ACM e-Energy \'26 in Banff.\
 </li>\
 </ul>\
 ');
