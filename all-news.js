@@ -94,7 +94,7 @@ May \'22 - Gave an invited talk on Multi-Cloud Serverless Computing at the IBM G
 March \'22 - Excited to be selected as a <a href="https://cloud.google.com/edu/researchers/innovators" target="_blank">Google Cloud Research Innovator</a>.\
 </li>\
 <li>\
-February \'22 - It was a pleasure to give <a href="https://wss.ce.sharif.edu/schedule" target="_blank">an invited talk</a> at my alma mater, Sharif University of Technology.\
+February \'22 - It was a pleasure to give <a href="https://wss-sharif.com/7th/seminars" target="_blank">an invited talk</a> at my alma mater, Sharif University of Technology.\
 </li>\
 <li>\
 November \'21 - Gave an invited talk at the Data Center Networking workshop.\
